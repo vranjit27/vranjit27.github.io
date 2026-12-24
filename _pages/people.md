@@ -7,9 +7,9 @@ permalink: /people/
 ## Advised by
 
 I've been fortunate to have been mentored by:
-- [C. Pandu Rangan](https://www.cse.iitm.ac.in/~prangan/)
+- [C. Pandu Rangan](https://en.wikipedia.org/wiki/C._Pandu_Rangan)
 - [Jonathan Katz](http://www.cs.umd.edu/~jkatz/)
-- [Vlad Kolesnikov](https://research.snap.com/team/vlad-kolesnikov/)
+- [Vlad Kolesnikov](https://faculty.cc.gatech.edu/~vlad/)
 - [Juan Garay](https://engineering.tamu.edu/cse/profiles/garay-juan.html)
 - [Yuval Ishai](https://www.cs.technion.ac.il/~yuvali/)
 - [Vinod Vaikuntanathan](https://people.csail.mit.edu/vinodv/)
