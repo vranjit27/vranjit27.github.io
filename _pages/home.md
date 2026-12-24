@@ -20,7 +20,7 @@ author_profile: false
   </div>
 </div>
 
-I'm a Research Scientist at Visa Research. In 2025–2026, I led evaluations of agent reliability, security, and resistance to manipulation.
+I'm a Research Scientist at Visa Research. In 2025–2026, I led a team evaluating AI agents.
 
 My current interests include evaluating agent reliability, security, and resistance to manipulation; designing general-purpose multi-agent harnesses; improving token efficiency on repeated tasks; applying interpretability techniques to fine-tuned models; and AI-powered defense.
 
