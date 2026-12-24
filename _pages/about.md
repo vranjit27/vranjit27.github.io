@@ -17,7 +17,7 @@ Before joining Visa, I worked in the Cryptography Group at Microsoft Research an
 
 I've been fortunate to have [great mentors](/people/#mentors) and have had the pleasure of mentoring many [talented interns](/people/#interns).
 
-I'm fascinated by how neural networks work, which is what draws me to interpretability. I'm especially interested in using it to pinpoint where an agent's trajectory starts to drift from its task, measure that drift, and help the agent get back on track.
+I'm fascinated by how neural networks work, which is what draws me to interpretability.
 
 <div>
   <a href="/files/ranjit_kumaresan_cv.pdf" class="btn btn--primary">Download CV</a> | 
