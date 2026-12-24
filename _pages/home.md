@@ -20,9 +20,7 @@ author_profile: false
   </div>
 </div>
 
-I'm a Research Scientist at Visa Research. I study how to tell when a tool-using AI agent has drifted from its task or reported success without enough evidence. In 2025–2026, I led evaluations of agent reliability, security, and resistance to manipulation.
-
-I'm interested in using GPU-based fine-tuning and reinforcement learning to test whether agents can learn to check uncertain outcomes before reporting success.
+I'm a Research Scientist at Visa Research. In 2025–2026, I led evaluations of agent reliability, security, and resistance to manipulation.
 
 In 2024, I worked on watermarking language model outputs and on secure inference. My earlier [publications](/publications/) cover cryptography, secure multiparty computation, privacy-preserving protocols, and blockchain payment systems.
 
